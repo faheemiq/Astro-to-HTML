@@ -1,0 +1,26 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+import '../styles/global.css';
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Head Content Here -->
+
+    <slot name="head" />
+  </head>
+  <body>
+    <Header />
+
+    <slot />
+
+    <Footer />
+
+    <slot name="footer" />
+  </body>
+</html>
